@@ -1,0 +1,24 @@
+body{
+    background-color:white;
+    font-family: 'Times New Roman', Times, serif;
+}
+table{
+    color: red;
+    font-size: larger;
+    ;
+}
+h2{
+    text-align: center;
+
+}
+th{
+    border:1px solid dotted;
+    background-colour:grey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font  ;
+}
+table{
+    margin: 100px;
+    border: 1px solid black;
+
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGESTRATION FORM</title>
+</head>
+<link rel="stylesheet" href="static/CSS/formb.css">
+<body>
+    <H2>STUDENT REGESTRATION FORM</H2>
+    <form>
+        <fieldset>
+            <legend>PERSONAL INFORMATION</legend>
+        <label for="FULL NAME">FULL NAME</label>
+        <input type="text" id="FULL NAME" required><BR><BR>
+        <Label id="EM">EMAIL</Label>
+        <INput type="email" required id="EM"><BR><BR>
+            <label for="PHONE">PHONE NUMBER</label>
+            <input type="tel" id="PHONE"><br><BR>
+                <label for="dob">DATE OF BIRTH</label>
+                <INput type="date" ID="dob"></INput><br> <br>
+                <label>GENDER</label><BR><BR>
+                    <label for="MALE">MALE</label>
+                    <input type="radio" id="MALE" name="GENDER"><BR><br>
+                    <label for="FEMALE"> FEMALE</label>
+                    <input type="radio" id="FEMALE" name="GENDER"><BR><bR>
+                        </fieldset>
+                        <fieldset>
+                            <legend>Academic information</legend>
+                        <label for="course">Course</label>
+                        <select id="course">
+                            <option value="fullstack">fullstack software development</option>
+                            <option value="cyber">CYBER SECURITY</option>
+                            <option value="DATASCIENCE">DATA SCIENCE</option>
+                            <option value="AI">AI</option>
+                        </select> <BR><BR>
+                            <label for="FILE"> UPLOAD FILE</label>
+                            <INput type="file" id="FILE" accept=".PDF " required></INput><BR><BR>
+                            <label for="terms ">ACCEPT TERMS AND CONDITION</label>
+                            <INput type="checkbox" id="terms"></INput><BR><BR>
+                                </fieldset>
+                        <BUtton type="submit"> SUBMIT</BUtton>
+
+    </form>
+    
+</body>
+</html>
