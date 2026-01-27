@@ -1,0 +1,27 @@
+body{
+    background-color: beige;
+
+}
+#SERVICES{
+    text-align: center;
+    background-color: cadetblue;
+    padding: 30px;
+}
+#safari{
+    padding: 20PX;
+    display: flex;
+}
+.dev{
+    background-color: antiquewhite;
+    border: 1px solid lightcoral;
+    border-radius: 5px;
+    margin: 10px;
+    text-align: center;
+    flex: 1PX;
+
+}
+@media( MAX-Width:760px){
+    body{
+        background-color: blue;
+    }
+}
